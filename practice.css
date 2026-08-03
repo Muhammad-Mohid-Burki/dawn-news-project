@@ -1,0 +1,500 @@
+/* body{ 
+    background-color: slategray;
+}
+#p1{
+    color: tomato;
+}
+#p2{
+    color: rgb(102, 255, 247)
+}
+#p3{
+    color: #59ff5f;
+ } */
+/* #p4{
+    color: hsl(300, 86%, 52%);
+}  */
+
+/* @font-face {
+    font-family: 'Roboto-Light'; 
+    src: url('fonts/Roboto-Light.ttf'); 
+}
+
+@font-face {
+    font-family: 'OpenSans'; 
+    src: url('fonts/OpenSans-VariableFont_wdth,wght.ttf'); 
+}
+
+h1 {
+    font-family: 'Roboto-Light', Verdana, Arial, sans-serif; 
+}
+
+p {
+    font-family: 'OpenSans', 'Lucida Console', 'Courier New', monospace; 
+    font-size: 1em; 
+    font-weight: bold; 
+    font-style: italic;
+} */
+
+/* h1{
+    border: 3px solid hsl(262, 100%, 56%);
+    border-radius: 20px;
+}
+p{
+    border-bottom: 3px solid rgb(252, 28, 28); 
+    border-top: 3px solid rgb(255, 255, 35);
+    border-left: 3px dotted rgb(255, 179, 37); 
+    border-right: 3px dotted rgb(62, 255, 62);
+}
+
+ */
+
+
+/* h1{ 
+    text-shadow: 3px 5px 5px hsl(219, 100%, 61%);  
+}
+#box1{ 
+    width: 100px; 
+    height: 100px; 
+    background-color: rgb(234, 234, 234);
+    box-shadow: 3px 3px 5px; 
+}
+ */
+
+/* Body{
+    margin: 0px;
+}
+.box{
+    border: 5px solid; 
+    font-size: 5em; 
+    width: 250px;
+    margin: 50px;
+}
+#box1{ 
+    background-color: hsl(0, 100%, 60%);
+    
+}
+#box2{ 
+    background-color: hsl(189, 100%, 55%);
+} */
+
+/* body{
+    border: 3px solid; 
+    display: flow-root; 
+}
+
+#img1{
+    float: left; 
+    margin-right: 10px; 
+}
+#img2{
+    float: right; 
+    margin-left: 10px;
+} */
+
+/* div{ 
+    border: 2px solid; 
+    height: 75px; 
+    overflow: auto; 
+} */
+
+
+
+/* div{
+    background-color: hsl(0, 100%, 75%); 
+    width: 100px; 
+    height: 100px; 
+    display: block;
+    
+}
+span{ 
+    background-color: hsl(204, 100%, 75%); 
+    width: 100px; 
+    height: 100px; 
+    display: inline;
+} */
+
+/* *{
+    box-sizing:border-box;
+}
+.container{
+    background-color: hsl(0, 0%, 24%); 
+    height: 100vh;
+}
+.box{ 
+    background-color: hsl(0, 0%, 100%); 
+    border: 2px solid; 
+    padding: 25px; 
+    height: auto; 
+    width: 50%; 
+    float: left; 
+    text-align: center; 
+
+    min-height: 50%;
+} */
+
+
+/* 
+#box1{ 
+    width: 200px; 
+    height: 200px; 
+    background-color: hsl(188, 100%, 63%); 
+    position: fixed; 
+    bottom: 10px;
+    right: 20px;
+    
+}
+
+#box2{
+    width: 200px; 
+    height: 200px; 
+    background-color: hsl(188, 100%, 63%); 
+    position: fixed; 
+    bottom: 10px;
+    left: 20px;
+    
+} */
+
+/* 
+body{
+    background-image: url(images/background.jpg); 
+    background-repeat: no-repeat; 
+    background-position: center; 
+    background-attachment: fixed; 
+    background-size: cover;
+} */
+
+/* #container{
+    border: 2px solid; 
+}
+
+#container p{ 
+    background-color: hsl(60, 100%, 70%);
+} */
+/* 
+#greeting p{ 
+    background-color: hsl(196, 100%, 81%); 
+    padding: 10px; 
+    display: none; 
+}
+#greeting:hover p{ 
+    display: block; 
+
+} */
+
+/* h1::first-letter {
+    font-size: 2em; 
+    font-style: italic;
+}
+
+p::first-line {
+    background-color: hsl(60, 100%, 77%);
+}
+
+p::selection {
+    color: rgb(89, 255, 71); 
+    background-color: hsl(0, 0%, 21%);
+}
+
+
+#fruitli::before {
+    content: ""; 
+}
+    
+#apple::after {
+    content: "🍎";
+}
+
+#orange::after {
+    content: "🍊";
+}
+
+#banana::after {
+    content: "🍌";
+}
+
+#fruit li::marker {
+    content: "✅";
+    color: hsl(120, 100%, 64%); 
+    font-size: 1.2em;
+} */
+
+/* .pagination{
+    text-align: center;
+}
+.pagination a{
+    color: black; 
+    text-decoration: none; 
+    padding: 8px 15px; 
+    display: inline-block;
+}
+.pagination a.active{
+    background-color: hsl(120, 100%, 70%);
+    font-weight: bold; 
+    border-radius: 5px;
+}
+.pagination a:hover:not(.active){ 
+    background-color: hsl(0, 0%, 77%); 
+    border-radius: 5px;
+}
+ */
+
+ /* .dropdown{
+    display: inline-block;
+ }
+
+.dropdown button{
+    background-color: hsl(0, 0%, 80%); 
+    color: white; 
+    padding: 10px 15px; 
+    border: none; 
+    cursor: pointer;
+}
+.dropdown a{
+    display: block; 
+    color: black; 
+    text-decoration: none; 
+    padding: 10px 15px;
+}
+.dropdown .content{
+    display: none; 
+    position: absolute; 
+    background-color: hsl(0, 0%, 95%);
+    min-width: 100px; 
+    box-shadow: 2px 2px 5px hsla(0, 0%, 0%, 0.8);
+}
+.dropdown:hover .content{ 
+    display: block;
+}
+.dropdown:hover button{ 
+    background-color: hsl(0, 0%, 70%);
+}
+.dropdown a:hover{ 
+    background-color: hsl(0, 0%, 90%);
+} */
+
+/* body{
+    margin: 0px;
+}
+main{ 
+    margin-left: 20px;
+    margin-right: 20px;
+}
+h1{ 
+    text-align: center;
+}
+.navbar ul{ 
+    list-style-type: none; 
+    background-color: hsl(0, 0%, 25%);
+    padding: 0px; 
+    margin: 0px; 
+    overflow: hidden;
+}
+.navbar a{ 
+    color: white; 
+    text-decoration: none; 
+    padding: 15px; 
+    display: block; 
+    text-align: center;
+}
+.navbar a:hover{
+    background-color: hsl(0, 0%, 10%);
+}
+
+.navbar li{ 
+    float: left;
+} */
+
+/* *{
+    box-sizing: border-box;
+}
+body{
+    margin: 0px;
+}
+header{ 
+    background-color: hsl(0, 0%, 86%);
+    text-align: center; 
+    padding: 25px;
+}
+.navbar{ 
+    background-color: hsl(0, 0%, 15%); 
+    height: 50px;
+}
+aside{
+    width: 20%;
+    float:left; 
+    padding: 10px; 
+
+}
+section{ 
+    width: 40%; 
+    float: left; 
+    padding: 10px;
+}
+article{ 
+    width: 40%;
+    float: left;
+    padding: 10px; 
+}
+footer{ 
+    display: block;
+    clear:both;
+    background-color: hsl(0, 0%, 86%);
+    text-align: center; 
+    padding: 25px;
+}
+@media screen and (max-width:600px){
+    aside, section, article{
+        width:100%;
+    }
+} */
+
+/* .gallery{
+    display: inline-block;
+    border: 1px solid hsl(0, 0%, 60%);
+    margin: 5px; 
+    width: 200px;
+}
+.gallery .description{ 
+    padding: 10px; 
+    text-align: center;
+}
+.gallery:hover{
+    border: 1px solid hsl(0, 0%, 20%);
+}
+.gallery img{
+    width:100%;
+} */
+
+/* .icons{
+    text-align: center;
+}
+.icons a{
+    text-decoration: none;
+    margin-right: 20px;
+}
+.icon-home:hover{
+    width: 64px;
+    height: auto;
+    display: inline-block;
+    filter: invert(34%) sepia(0%) saturate(0%) hue-rotate(185deg) brightness(89%) contrast(92%);
+}
+
+.icon-owl:hover{
+    width: 64px;
+    height: auto;
+    display: inline-block;
+    filter: brightness(0) saturate(100%) invert(69%) sepia(85%) hue-rotate(145deg) saturate(1982%) brightness(101%) contrast(107%);
+
+}
+ */
+
+/* .container{
+    display: flex;
+    border: 10px solid black;
+    height: 90vh;
+    
+}
+.box{
+    width: 150px;
+    height: 150px;
+    font-size: 8em;
+    text-align: center;
+    border-radius: 15;
+}
+#box1{
+    background-color: hsl(0, 100%, 70%);
+}
+#box2{
+    background-color: hsl(52, 100%, 70%);
+}
+#box3{
+    background-color: hsl(111, 100%, 70%);
+}
+#box4{
+    background-color: hsl(201, 100%, 70%);
+} */
+
+/* body{
+    margin: 0;
+}
+.box{
+        width: 250px; 
+    height: 250px;
+    border: 5px solid;
+    font-size: 13em;
+    text-align: center;
+    transform: translateX(100%) rotateZ(180deg) scaleX(2)
+}
+
+#box1{
+    background-color: hsl(120, 100% 70%);
+}
+#box2{
+    background-color: hsl(52, 100%, 70%);
+}
+#box3{
+    background-color: hsl(111, 100%, 70%);
+}
+#box4{
+    background-color: hsl(201, 100%, 70%);
+} */
+/* 
+.box{
+        width: 250px; 
+    height: 250px;
+    border: 5px solid;
+    font-size: 13em;
+    text-align: center;
+    animation-name: slideLeft;
+    animation-duration: 2s;
+    animation-iteration-count: 3;
+    animation-direction: alternate;
+    animation-timing-function: ease-in-out;
+}
+
+#box1{
+    background-color: hsl(120, 100% 70%);
+}
+#box2{
+    background-color: hsl(52, 100%, 70%);
+}
+#box3{
+    background-color: hsl(111, 100%, 70%);
+}
+#box4{
+    background-color: hsl(201, 100%, 70%);
+}
+@keyframes slideLeft{
+    from{transform: translateX(300%);}
+}
+@keyframes slideRight{
+    to{transform: translateX(300%);}
+}
+@keyframes slideUp{
+    from{transform: translateY(300%);}
+}
+@keyframes slideDown{
+    to{transform: translateY(300%);}
+}
+@keyframes rotate{
+    50%{transform: rotateZ(300%);}
+}
+@keyframes grow{
+    50%{transform: scale(2, 2);}
+}
+@keyframes shrink{
+    50%{transform: scale(0.5, 0.5);}
+}
+@keyframes fade{
+    50%{opacity: 1}
+}
+@keyframes colorChange{
+    0%{background-color: hsl(120, 100% 70%);}
+    30%{background-color: hsl(52, 100%, 70%);}
+    60%{background-color: hsl(111, 100%, 70%);}
+    100%{background-color: hsl(201, 100%, 70%);}
+}
+@keyframes glow{
+    50%{box-shadow: 0px 0px 50px hsl(60, 100%, 60%);}
+
+} */
